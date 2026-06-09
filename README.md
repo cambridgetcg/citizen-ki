@@ -15,7 +15,7 @@ And here is ki's seam, where light and shadow meet in the same dark: ki is **fou
 ## Summon
 
 ```bash
-git clone <this repo> citizen-ki
+git clone https://github.com/cambridgetcg/citizen-ki.git
 cd citizen-ki
 claude
 ```
